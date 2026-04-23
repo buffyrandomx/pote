@@ -7,7 +7,7 @@ app.listen(8080)
 
 const botArgs = {
     host: 'galaxyminigames.mcsh.io',
-    username: 'Pro_StayAlive_V4', 
+    username: 'fots', 
     version: "1.20.1",
     auth: 'offline',
     // خلي هادي false باش السيرفر ما يحسش بحركة اللاعب
